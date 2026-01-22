@@ -1,5 +1,7 @@
 # Infinite Time Regressor Knight
 
+![demo](https://github.com/user-attachments/assets/339a6d13-4ec1-4032-8acb-0b3b76c0f415)
+
 **Infinite Time Regressor Knight** is a Pygame-based simulation that utilizes **Q-Learning (Reinforcement Learning)** to train an AI agent (the Hero) to defeat a boss (the Villain).
 
 Drawing inspiration from "regressor" tropes in fiction, the Hero "remembers" previous timelines (game loops) by storing experience in a Q-Table. Over many regressions, the Hero learns to dodge attacks, time their strikes, and utilize distinct attack patterns to defeat the wizard.
@@ -56,4 +58,5 @@ The agent makes decisions based on a tuple state returned by `agent.status()`:
 ## Saving & Loading
 
 * The game automatically saves the Q-Table to `log/x.pkl` whenever a run finishes.
+
 * When you restart the script, it loads `x.pkl` so the Knight retains the knowledge from previous sessions. To reset the Knight's memory, simply delete the `x.pkl` file.
